@@ -111,6 +111,22 @@ score, profile = metric.compute(metric.load_spans("spans.csv"))
 
 <br>
 
+## Citation
+
+If you use SCRIPT in your research, please cite our paper:
+
+```bibtex
+@inproceedings{badawi2026script,
+  title={Do LLMs Follow a Behavioral Script? Measuring Structural Choreography and Rigidity from Positions and Transitions},
+  author={Badawi, Abeer and Riyazat, Mohammadreza and Dolatabadi, Elham},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2026},
+  url={https://scriptmetric.com/}
+}
+```
+
+
+
 ## Data
 
 <sub><i>Datasets are downloaded from their original sources, at the exact versions used in the paper, by</i> `reproduce.sh data`<i>; none are stored in this repository.</i></sub>
