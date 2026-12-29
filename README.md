@@ -129,6 +129,6 @@ If you use SCRIPT in your research, please cite our paper:
 
 ## Data
 
-<sub><i>Datasets are downloaded from their original sources, at the exact versions used in the paper, by</i> `reproduce.sh data`<i>; none are stored in this repository.</i></sub>
+Datasets are downloaded from their original sources, at the exact versions used in the paper, by</i> `reproduce.sh data`<i>; none are stored in this repository.
 
 [Cognitive Atrophy Benchmark](https://huggingface.co/datasets/abadawi/Cognitive_Atrophy_Benchmark) · [MINT / Lend an Ear](https://github.com/honglizhan/mint-empathy) · [AnnoMI](https://github.com/uccollab/AnnoMI) · [span annotations (WMT24, data-to-text, propaganda)](https://github.com/llm-span-annotators/span-annotation) · [RAGTruth](https://github.com/ParticleMedia/RAGTruth)
