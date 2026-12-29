@@ -13,19 +13,19 @@
 
 <img src="assets/script_method_figure.png" width="100%" alt="Figure 1">
 
-<sub><i>Figure 1 of the paper: from one annotated response to the score and the profile. The response (gold) is followed through every step.</i></sub>
+Figure 1 of the paper: from one annotated response to the score and the profile. The response (gold) is followed through every step.
 
 <br><br>
 
 <img src="assets/script_listening_figure.png" width="100%" alt="Figure 2">
 
-<sub><i>Figure 2: where each behaviour sits, turn by turn. Five models repeat the same positional script at every stage of a conversation; the human therapist answering the same user changes as the conversation goes on. Right: the models' behaviour shifts with an explicit safety cue, far less with the affective intensity of the message.</i></sub>
+Figure 2: where each behaviour sits, turn by turn. Five models repeat the same positional script at every stage of a conversation; the human therapist answering the same user changes as the conversation goes on. Right: the models' behaviour shifts with an explicit safety cue, far less with the affective intensity of the message.
 
 <br><br>
 
 <img src="assets/script_profile_figure.png" width="100%" alt="Figure B.3">
 
-<sub><i>Figure B.3: tied scores, five profiles. Four of the five scores overlap; the profiles behind them name the model from a handful of annotated responses.</i></sub>
+Figure B.3: tied scores, five profiles. Four of the five scores overlap; the profiles behind them name the model from a handful of annotated responses.
 
 <br>
 
@@ -36,7 +36,7 @@
 
 ## Setup
 
-<sub><i>Python 3.10+, two dependencies for the metric, five for the paper (the hand-built figures use a headless browser: an installed Google Chrome, or</i> <code>python -m playwright install chromium</code><i>). No API key needed: the blind LLM annotation layer of Testbed 1 is included as an event file (labels and positions, no text) at</i> <code>data/llm_span_events.csv</code><i>; the span-by-span agreement table of Appendix A ships as its result in</i> <code>data/</code><i>, and only regenerating it from scratch needs the per-reply cache, which a DeepSeek key rebuilds.</i></sub>
+Python 3.10+, two dependencies for the metric, five for the paper (the hand-built figures use a headless browser: an installed Google Chrome, or</i> <code>python -m playwright install chromium</code><i>). No API key needed: the blind LLM annotation layer of Testbed 1 is included as an event file (labels and positions, no text) at</i> <code>data/llm_span_events.csv</code><i>; the span-by-span agreement table of Appendix A ships as its result in</i> <code>data/</code><i>, and only regenerating it from scratch needs the per-reply cache, which a DeepSeek key rebuilds.
 
 ```bash
 git clone https://github.com/Mriyazat/script-metric.git && cd script-metric
@@ -63,7 +63,7 @@ bash reproduce.sh data          # fetch and verify every input, once (~500 MB)
 <tr><td><img src="https://img.shields.io/badge/worked%20example-project%20page-e9a400?style=flat-square" alt="example"></td><td><code>bash reproduce.sh example</code></td></tr>
 </table>
 
-<sub><i>Appendix, one command per section.</i></sub>
+Appendix, one command per section.
 
 <table>
 <tr><td><img src="https://img.shields.io/badge/A-26323a?style=flat-square" alt="A"></td><td><code>bash reproduce.sh A</code></td>
@@ -88,7 +88,7 @@ bash reproduce.sh data          # fetch and verify every input, once (~500 MB)
 
 ## Use SCRIPT on your own annotations
 
-<sub><i>A CSV with</i> `response_id`, `label`, `position` <i>(span start in [0, 1]), one row per annotated span.</i> `examples/spans.csv` <i>is a ready-made example: 150 replies of one model under the 20-code manual.</i></sub>
+A CSV with</i> `response_id`, `label`, `position` <i>(span start in [0, 1]), one row per annotated span.</i> `examples/spans.csv` <i>is a ready-made example: 150 replies of one model under the 20-code manual.
 
 ```bash
 python -m scriptmetric.metric  score    examples/spans.csv      # SCRIPT, C, M and z for the example
